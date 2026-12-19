@@ -2,6 +2,12 @@
 
 Este proyecto tiene como objetivo analizar los datos de Airbnb en Argentina, utilizando herramientas de Python y Power BI. El propósito es obtener información sobre el mercado de alojamiento, las preferencias de los viajeros, los precios, las ubicaciones y las tendencias.
 
+## Entregable, resultado y aplicación
+
+- **Entregable.** Un [notebook de Python](EDA.ipynb) que prepara anuncios, calendarios y reseñas, y un [informe de Power BI](Dashboard.pbix) para explorar el mercado de alojamiento.
+- **Resultado del análisis.** La salida guardada del notebook muestra **8.661.181 filas en una tabla intermedia** tras cruzar el calendario con los anuncios y eliminar las filas con datos faltantes en ese paso. Son filas de calendario, con observaciones por anuncio y fecha.
+- **Aplicación.** Un operador de alojamientos podría filtrar fechas y alojamientos comparables para saber dónde se ubica su tarifa de fin de semana frente a los precios publicados. Para medir ocupación efectiva, incorporaría sus propias reservas confirmadas.
+
 ## ETL en Python
 
 Para realizar el proceso de extracción, transformación y carga (ETL) de los datos, se utilizó el lenguaje de programación Python. Se descargaron los datos de Airbnb desde el sitio web [Inside Airbnb](http://insideairbnb.com/get-the-data.html), que ofrece datos públicos sobre los anuncios de Airbnb en diferentes ciudades del mundo. Se seleccionaron los archivos correspondientes a Buenos Aires, Córdoba, Mendoza y Bariloche, que son las principales ciudades turísticas de Argentina.
